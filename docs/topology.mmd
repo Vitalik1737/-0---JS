@@ -1,0 +1,7 @@
+flowchart TB
+  H["Хост-компьютер / VirtualBox"]
+  H --> DEV["DEV VM — Ubuntu Server\nInternal Network: dev-net\nИнтернет: НЕТ"]
+  H --> STAGE["STAGE VM — Ubuntu Server\nNAT / тестовая сеть\nИнтернет: по необходимости"]
+  H --> PROD["PROD VM — Ubuntu Server\nОтдельная NAT-сеть\nОграниченный доступ"]
+  H -. "SSH :2222 → :22" .-> STAGE
+  H -. "SSH :2223 → :22" .-> PROD
