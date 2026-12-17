@@ -1,0 +1,9 @@
+{
+  "name": "lab2-ci-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo Node.js project for GitHub Actions CI laboratory work",
+  "scripts": {
+    "lint": "node --check app.js"
+  }
+}
